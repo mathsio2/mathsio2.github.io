@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freitas Mathéo, portfolio de BTS SIO SISR</title>
+<meta name="description" content="Portfolio de BTS Services Informatiques aux Organisations : parcours, cours des deux années, réalisations et tableau de synthèse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Cache l'accueil avant le premier affichage, pour que les curseurs le dessinent. Si le dessin ne part pas, tout réapparaît.
+  (function (h) {
+    var vu = false; try { vu = sessionStorage.getItem('dessin-vu' + location.pathname); } catch (e) {}
+    // « ?dessin » dans l'adresse : l'animation part toujours, même si l'appareil demande moins d'animations.
+    if (location.search !== '?dessin' && (vu || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    h.classList.add('dessin');
+    setTimeout(function () { if (!window.dessinParti) h.classList.remove('dessin'); }, 4000);
+  })(document.documentElement);
+</script>
+<script src="dessin.js" defer></script>
+</head>
+<body>
+<header class="accueil container">
+  <nav class="nav" aria-label="Principale">
+    <a href="#parcours">Parcours</a><a href="#cours">Cours</a><a href="#realisations">Réalisations</a><a href="#stage">Stage</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="ouverture">
+    <div class="presente">
+      <h1 data-dessin="texte">Freitas Mathéo</h1>
+      <p class="intro" data-dessin>Mon portfolio de BTS Services Informatiques aux Organisations, option Solutions d’Infrastructure, Systèmes et Réseaux.</p>
+      <a class="btn" href="#realisations" data-dessin>Voir mes réalisations</a>
+    </div>
+    <table class="synthese">
+      <caption class="cache">Tableau de synthèse : les compétences du bloc 1 travaillées dans chaque réalisation</caption>
+      <thead><tr><td></td><th scope="col"><span data-dessin data-par="0">Gérer le patrimoine informatique</span></th><th scope="col"><span data-dessin data-par="1">Répondre aux incidents et aux demandes</span></th><th scope="col"><span data-dessin data-par="2">Développer la présence en ligne</span></th><th scope="col"><span data-dessin data-par="3">Travailler en mode projet</span></th><th scope="col"><span data-dessin data-par="4">Mettre à disposition un service</span></th><th scope="col"><span data-dessin data-par="5">Organiser son développement professionnel</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row" data-dessin><a href="#ad">Annuaire Active Directory</a></th><td><span class="coche k1" data-dessin="coche" data-par="0"><span class="cache">oui</span></span></td><td></td><td></td><td></td><td><span class="coche k5" data-dessin="coche" data-par="4"><span class="cache">oui</span></span></td><td></td></tr>
+        <tr><th scope="row" data-dessin><a href="#vlan">Routage entre VLAN</a></th><td></td><td></td><td></td><td></td><td><span class="coche k5" data-dessin="coche" data-par="4"><span class="cache">oui</span></span></td><td></td></tr>
+        <tr><th scope="row" data-dessin><a href="#glpi">Parc et tickets GLPI</a></th><td><span class="coche k1" data-dessin="coche" data-par="0"><span class="cache">oui</span></span></td><td><span class="coche k2" data-dessin="coche" data-par="1"><span class="cache">oui</span></span></td><td></td><td><span class="coche k4" data-dessin="coche" data-par="3"><span class="cache">oui</span></span></td><td><span class="coche k5" data-dessin="coche" data-par="4"><span class="cache">oui</span></span></td><td></td></tr>
+        <tr><th scope="row" data-dessin><a href="#web">Serveur web protégé</a></th><td></td><td></td><td></td><td></td><td><span class="coche k5" data-dessin="coche" data-par="4"><span class="cache">oui</span></span></td><td></td></tr>
+        <tr><th scope="row" data-dessin><a href="#stage">Stage chez Simon Martin</a></th><td><span class="coche k1" data-dessin="coche" data-par="0"><span class="cache">oui</span></span></td><td><span class="coche k2" data-dessin="coche" data-par="1"><span class="cache">oui</span></span></td><td></td><td></td><td><span class="coche k5" data-dessin="coche" data-par="4"><span class="cache">oui</span></span></td><td></td></tr>
+        <tr><th scope="row" data-dessin><a href="#contact">TryHackMe et ce portfolio</a></th><td></td><td></td><td><span class="coche k3" data-dessin="coche" data-par="2"><span class="cache">oui</span></span></td><td></td><td></td><td><span class="coche k6" data-dessin="coche" data-par="5"><span class="cache">oui</span></span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</header>
+
+<main>
+  <section id="parcours"><div class="container deux">
+    <div><h2 data-dessin="texte">Du droit à l’informatique</h2></div>
+    <ul class="lignes">
+      <li data-dessin><span class="date">2025 à 2027</span><div><strong>BTS Services Informatiques aux Organisations</strong><span>Lycée Élie Vinet, Barbezieux</span></div></li>
+      <li data-dessin><span class="date">2022</span><div><strong>Première année de droit</strong><span>Université de Poitiers, Angoulême</span></div></li>
+      <li data-dessin><span class="date">2021</span><div><strong>Baccalauréat général</strong><span>Lycée Marguerite de Valois, Angoulême</span></div></li>
+    </ul>
+  </div></section>
+
+  <section id="cours"><div class="container deux">
+    <div><h2 data-dessin="texte">Première année</h2><p data-dessin>Les bases : monter une machine, la relier aux autres, l’administrer.</p></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Septembre 2025</span><div><strong>Premier réseau sous Packet Tracer</strong><span>Relier des équipements et simuler un réseau Wi-Fi</span></div></li>
+        <li data-dessin><span class="date">Septembre 2025</span><div><strong>Virtualisation</strong><span>Modèles Debian, Ubuntu, Windows 11 et Windows Server 2022 sous VirtualBox et VMware</span></div></li>
+        <li data-dessin><span class="date">Septembre 2025</span><div><strong>Disques et fichiers</strong><span>Partitionnement et commandes, sous Linux et sous Windows</span></div></li>
+        <li data-dessin><span class="date">Octobre 2025</span><div><strong>Administration de base</strong><span>Utilisateurs, processus, services et paquets, en Bash et en PowerShell</span></div></li>
+        <li data-dessin><span class="date">Novembre 2025</span><div><strong>Réseaux virtuels</strong><span>NAT, pont et réseau privé d’hôte</span></div></li>
+        <li data-dessin><span class="date">Décembre 2025</span><div><strong>Routage et gestion de parc</strong><span>Routeur Cisco 2901, puis GLPI sur Debian</span></div></li>
+        <li data-dessin><span class="date">Janvier 2026</span><div><strong>Services web</strong><span>Sites virtuels Apache et accès protégés</span></div></li>
+        <li data-dessin><span class="date">Mars 2026</span><div><strong>DNS</strong><span>Évaluation pratique</span></div></li>
+        <li data-dessin><span class="date">Printemps 2026</span><div><strong>Attaque par ransomware</strong><span>Simulation en réseau isolé, puis déchiffrement</span></div></li>
+        <li data-dessin><span class="date">Toute l’année</span><div><strong>Algorithmique</strong><span>Écrire un algorithme, puis le programmer en Python</span></div></li>
+      </ul>
+  </div></section>
+
+  <section id="deuxieme-annee"><div class="container deux">
+    <div><h2 data-dessin="texte">Deuxième année</h2><p data-dessin>Le réseau d’une entreprise entière, et sa sécurité.</p></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Septembre 2026</span><div><strong>VLAN et routage</strong><span>Switchs Cisco, lien trunk, switch de niveau 3 et ACL</span></div></li>
+        <li data-dessin><span class="date">Octobre 2026</span><div><strong>Active Directory</strong><span>Comptes, partages et stratégies de groupe sous Windows Server</span></div></li>
+        <li data-dessin><span class="date">Novembre 2026</span><div><strong>Pare-feu Linux</strong><span>Filtrage, NAT et DMZ avec iptables, nftables et ufw</span></div></li>
+        <li data-dessin><span class="date">Novembre 2026</span><div><strong>Support avec GLPI</strong><span>Une demande, un ticket, des tâches planifiées</span></div></li>
+        <li data-dessin><span class="date">Décembre 2026</span><div><strong>Fail2ban</strong><span>Bannir les adresses qui forcent un serveur</span></div></li>
+        <li data-dessin><span class="date">Décembre 2026</span><div><strong>Messagerie sécurisée</strong><span>Postfix, Dovecot, certificats TLS et lutte contre le spam</span></div></li>
+      </ul>
+  </div></section>
+
+  <section id="programme"><div class="container deux">
+    <div><h2 data-dessin="texte">Au programme jusqu’à l’examen</h2><p data-dessin>D’après le référentiel du diplôme et mes sujets de cours.</p></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Projet d’équipe</span><div><strong>Le réseau complet d’une PME</strong><span>VLAN, Active Directory, DFS, DMZ et cloud privé</span></div></li>
+        <li data-dessin><span class="date">Bloc 2</span><div><strong>Continuité et supervision</strong><span>Garder un service debout, le surveiller, automatiser les tâches</span></div></li>
+        <li data-dessin><span class="date">Bloc 3</span><div><strong>Incidents de sécurité</strong><span>Détecter une action malveillante, l’analyser, y répondre</span></div></li>
+        <li data-dessin><span class="date">Bloc 3</span><div><strong>Données personnelles</strong><span>Appliquer la réglementation et conserver des preuves numériques</span></div></li>
+        <li data-dessin><span class="date">Stage</span><div><strong>Cinq à six semaines en entreprise</strong><span>Le deuxième stage de la formation</span></div></li>
+      </ul>
+  </div></section>
+
+  <section id="realisations"><div class="container">
+    <h2 data-dessin="texte">Mes réalisations</h2>
+
+    <article class="travail" id="ad">
+      <div class="recit">
+        <h3 data-dessin>L’annuaire d’une entreprise sur deux sites</h3>
+        <p class="date" data-dessin>Octobre 2026, Windows Server, Active Directory, PowerShell, Debian</p>
+        <p data-dessin>J’ai créé le domaine, puis 14 comptes avec un script PowerShell. Chaque service a son dossier partagé, et les droits passent par des groupes, jamais par une personne.</p>
+        <p data-dessin>Cinq stratégies règlent les postes : fond d’écran du site, écran de veille, lecteurs réseau. Un poste Debian a aussi rejoint le domaine.</p>
+        <p data-dessin><strong>La difficulté :</strong> le service Export devait garder le panneau de configuration, mais il était bloqué comme les autres. Je lui ai refusé l’application de la stratégie, dans l’onglet Délégation.</p>
+        <ul class="acquis" data-dessin><li class="k1">Gérer le patrimoine informatique</li><li class="k5">Mettre à disposition un service</li></ul>
+      </div>
+      <div class="vues">
+        <figure data-dessin><img src="captures/ad-groupes.png" width="635" height="410" alt="PowerShell : la liste des groupes de droits, et le groupe GG-COM-ALL membre de DL-COM-RW"><figcaption>Les groupes de droits, vérifiés en PowerShell.</figcaption></figure>
+        <figure data-dessin><img src="captures/ad-panneau-bloque.png" width="704" height="208" alt="Message Windows : opération annulée en raison de restrictions sur cet ordinateur"><figcaption>Le panneau de configuration, bloqué pour le service Commercial.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="travail" id="vlan">
+      <div class="recit">
+        <h3 data-dessin>Sept VLAN qui se parlent, mais pas tous</h3>
+        <p class="date" data-dessin>Septembre 2026, Cisco Packet Tracer</p>
+        <p data-dessin>J’ai relié les VLAN de trois façons : un routeur simple, un seul câble partagé, puis un switch de niveau 3.</p>
+        <p data-dessin>Des ACL trient ensuite le trafic. Le serveur web répond en HTTPS mais pas au ping, et le serveur SQL n’est joignable que par un seul VLAN.</p>
+        <p data-dessin><strong>Ce que j’en retiens :</strong> avec un seul câble, tout le réseau tombe si ce câble tombe. Et dans une ACL, la règle la plus précise se place en haut.</p>
+        <ul class="acquis" data-dessin><li class="k5">Mettre à disposition un service</li></ul>
+      </div>
+      <div class="vues">
+        <figure class="maquette" data-dessin><img src="captures/vlan-maquette.png" width="492" height="714" alt="Maquette Packet Tracer : un switch central relié à un routeur, deux serveurs et cinq postes"><figcaption>La maquette, avec le switch de niveau 3 au centre.</figcaption></figure>
+        <figure data-dessin><img src="captures/vlan-acl.png" width="687" height="336" alt="Commande show access-lists : les règles actives et leur nombre de correspondances"><figcaption>Les règles actives et les paquets qu’elles ont arrêtés.</figcaption></figure>
+      </div>
+    </article>
+
+    <div class="paire">
+      <article class="recit" id="glpi">
+        <h3 data-dessin>Un ticket GLPI, de la demande au dossier partagé</h3>
+        <p class="date" data-dessin>Novembre 2026, GLPI, Debian, Windows 10</p>
+        <p data-dessin>Une comptable demande un dossier partagé. Ce n’est pas une panne, donc je l’enregistre comme une demande et je la découpe en quatre tâches : créer le dossier, donner les droits, tester, prévenir.</p>
+        <p data-dessin>À la fin, son lecteur Z: est monté et le fichier de test arrive bien sur le serveur.</p>
+        <ul class="acquis" data-dessin><li class="k1">Gérer le patrimoine informatique</li><li class="k2">Répondre aux incidents et aux demandes</li><li class="k4">Travailler en mode projet</li><li class="k5">Mettre à disposition un service</li></ul>
+      </article>
+      <article class="recit" id="web">
+        <h3 data-dessin>Un serveur web qui bannit les intrus</h3>
+        <p class="date" data-dessin>Décembre 2026, Nginx, Apache, Fail2ban, Kali</p>
+        <p data-dessin>Nginx reçoit tout le trafic en HTTPS. Apache n’écoute qu’en local, donc on ne peut pas le contourner.</p>
+        <p data-dessin>Fail2ban lit les journaux et bannit une adresse après trop d’échecs. En plus, je recommande des clés SSH et l’interdiction de se connecter en root.</p>
+        <ul class="acquis" data-dessin><li class="k5">Mettre à disposition un service</li></ul>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="stage"><div class="container deux">
+    <div><h2 data-dessin="texte">Cinq semaines chez Simon Martin</h2><p data-dessin>Stage de première année, juin et juillet 2026, à Val-de-Cognac.</p><ul class="acquis" data-dessin><li class="k1">Gérer le patrimoine informatique</li><li class="k2">Répondre aux incidents et aux demandes</li><li class="k5">Mettre à disposition un service</li></ul></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Comptes</span><div><strong>Active Directory</strong><span>Gérer les comptes et les accès des utilisateurs</span></div></li>
+        <li data-dessin><span class="date">Support</span><div><strong>GLPI</strong><span>Dépanner et aider les collègues</span></div></li>
+        <li data-dessin><span class="date">Postes</span><div><strong>Windows</strong><span>Installer et configurer les ordinateurs</span></div></li>
+        <li data-dessin><span class="date">Réseau</span><div><strong>Switchs et VLAN</strong><span>Surveiller les équipements</span></div></li>
+        <li data-dessin><span class="date">Maintenance</span><div><strong>PowerShell</strong><span>Automatiser les tâches qui reviennent</span></div></li>
+      </ul>
+  </div></section>
+
+  <section id="blackjack"><div class="container travail bonus">
+    <div class="recit">
+      <h2 data-dessin="texte">En bonus, le blackjack de la classe</h2>
+      <p data-dessin>À la pause, on aimait jouer au blackjack, mais on n’avait pas d’argent à miser. J’ai cherché une solution : un site où toute la classe joue avec de l’argent fictif.</p>
+      <p data-dessin>Ce n’est ni au programme, ni ma spécialité. Je l’ai fait avec l’aide d’une IA, Claude.</p>
+      <a class="btn" href="blackjack-sio/index.html" data-dessin>Voir le jeu</a>
+    </div>
+    <img src="blackjack-sio/captures/2-partie.jpg" width="1440" height="900" alt="Partie en cours : trois mains face au croupier" data-dessin>
+  </div></section>
+
+  <section id="contact"><div class="container fin">
+    <h2 data-dessin="texte">Et après le BTS</h2>
+    <p class="intro" data-dessin>Je cherche un contrat d’apprentissage d’un an dès septembre 2027, à Angoulême ou Bordeaux. À côté des cours, je me forme à la cybersécurité sur TryHackMe.</p>
+    <a class="btn" href="mailto:freitasmatheo@gmail.com" data-dessin>freitasmatheo@gmail.com</a>
+  </div></section>
+</main>
+<footer class="container colophon"><p>Freitas Mathéo, BTS SIO SISR, session 2027</p><button type="button" id="revoir">Revoir le dessin</button></footer>
+</body>
+</html>
