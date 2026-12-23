@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIO Vingt-et-1, projet de Freitas Mathéo</title>
+<meta name="description" content="Un blackjack en ligne, seul ou à plusieurs, où c’est le serveur qui distribue et qui compte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script>
+  // Cache l'accueil avant le premier affichage, pour que les curseurs le dessinent. Si le dessin ne part pas, tout réapparaît.
+  (function (h) {
+    var vu = false; try { vu = sessionStorage.getItem('dessin-vu' + location.pathname); } catch (e) {}
+    // « ?dessin » dans l'adresse : l'animation part toujours, même si l'appareil demande moins d'animations.
+    if (location.search !== '?dessin' && (vu || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    h.classList.add('dessin');
+    setTimeout(function () { if (!window.dessinParti) h.classList.remove('dessin'); }, 4000);
+  })(document.documentElement);
+</script>
+<script src="../dessin.js" defer></script>
+</head>
+<body>
+<header class="accueil container projet">
+  <a href="../index.html#blackjack">Retour au portfolio</a>
+  <h1 data-dessin="texte">SIO Vingt-et-1</h1>
+  <p class="intro" data-dessin>Un projet bonus, hors programme. À la pause, la classe jouait au blackjack sans argent à miser : ici, on joue ensemble, en argent fictif.</p>
+  <div class="ecrans">
+    <img src="captures/2-partie.jpg" width="1440" height="900" alt="Une partie sur ordinateur : trois mains face au croupier" data-dessin>
+    <img src="captures/7-telephone.jpg" width="780" height="1688" alt="La même table sur téléphone" data-dessin>
+  </div>
+</header>
+<main>
+  <section><div class="container deux">
+    <div><h2 data-dessin="texte">Le joueur demande, le serveur décide</h2><p data-dessin>Dans la première version, le navigateur calculait tout. On pouvait donc se donner autant d’argent qu’on voulait.</p></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Le navigateur</span><div><strong>Envoie l’action</strong><span>Miser, tirer, rester. Il ne connaît pas la carte cachée</span></div></li>
+        <li data-dessin><span class="date">Le serveur</span><div><strong>Mélange les cartes et joue le croupier</strong><span>Il calcule aussi les gains</span></div></li>
+        <li data-dessin><span class="date">La base</span><div><strong>Garde le solde</strong><span>Seul le serveur peut le changer</span></div></li>
+      </ul>
+  </div></section>
+  <section><div class="container">
+    <h2 data-dessin="texte">Trois mains, six places, un tchat</h2>
+    <div class="galerie">
+        <figure data-dessin><img src="captures/3-resultat.jpg" width="1440" height="900" alt="Fin de manche, les trois mains gagnent"><figcaption>Le croupier dépasse 21, les trois mains gagnent.</figcaption></figure>
+        <figure data-dessin><img src="captures/6-tableau-strategique.jpg" width="1440" height="900" alt="Tableau stratégique"><figcaption>Le tableau stratégique donne le meilleur coup.</figcaption></figure>
+        <figure data-dessin><img src="captures/4-boutique.jpg" width="1440" height="900" alt="Boutique de thèmes, de cartes et de titres"><figcaption>La boutique : thèmes, dos de cartes et titres.</figcaption></figure>
+        <figure data-dessin><img src="captures/1-accueil.jpg" width="1440" height="900" alt="Table vide avant les mises"><figcaption>La table avant les mises. On invite ses amis avec un code.</figcaption></figure>
+      </div>
+  </div></section>
+  <section><div class="container deux">
+    <div><h2 data-dessin="texte">90 versions et 102 tests automatiques</h2><p data-dessin>Fait en novembre et décembre 2026, avec l’aide d’une IA, Claude.</p></div>
+    <ul class="lignes">
+        <li data-dessin><span class="date">Le site</span><div><strong>React, TypeScript, Tailwind CSS</strong><span>Il affiche la table et envoie les actions</span></div></li>
+        <li data-dessin><span class="date">Le serveur</span><div><strong>Cloudflare Workers</strong><span>Il applique les règles du jeu</span></div></li>
+        <li data-dessin><span class="date">Les comptes</span><div><strong>Firebase</strong><span>Connexion, base de données et hébergement</span></div></li>
+        <li data-dessin><span class="date">L’appli</span><div><strong>Android</strong><span>Elle parle au même serveur</span></div></li>
+      </ul>
+  </div></section>
+</main>
+<footer class="container colophon"><p>Freitas Mathéo, BTS SIO SISR, session 2027</p><button type="button" id="revoir">Revoir le dessin</button></footer>
+</body>
+</html>
